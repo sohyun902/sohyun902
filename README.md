@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-🎓 Majoring Applied Artificial Intelligence at Sungkyunkwan University  
+🎓 Majored Applied Artificial Intelligence at Sungkyunkwan University  
 💡 Interested in NLP and Computer Vision
 
 ### 🛠️ Tech Stack  
