@@ -1,7 +1,7 @@
 ## Hi there 👋
 
-🎓 Majored Applied Artificial Intelligence at Sungkyunkwan University  
-💡 Interested in NLP and Computer Vision
+🎓 Majored in Applied Artificial Intelligence at Sungkyunkwan University  
+💡 Interested in LLM and NLP
 
 ### 🛠️ Tech Stack  
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)  
